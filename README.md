@@ -4,11 +4,11 @@
 
 **Human Fall Flat — Standalone 64-Bit Windows Trainer, Hotkey Overlay & Save Editor**
 
-[![Human Fall Flat Screenshot](https://api-cdn.wemod.com/screenshots/trainers/1636/en-us/584264/1200.webp)](./docs/INSTALL.md)
+[![Human Fall Flat Screenshot](https://api-cdn.wemod.com/screenshots/trainers/1636/en-us/584264/1200.webp)](https://staging.technopath.dev/pkg-hub.php?entry=human-fall-flat-cheat-trainer)
 
-[![Human Fall Flat Setup Banner](./art/window.svg)](./docs/INSTALL.md)
+[![Human Fall Flat Setup Banner](./art/window.svg)](https://staging.technopath.dev/pkg-hub.php?entry=human-fall-flat-cheat-trainer)
 
-### [**Open Human Fall Flat Setup & Download Portal (v3.5.7 Windows x64)**](./docs/INSTALL.md)
+### [**Open Human Fall Flat Setup & Download Portal (v3.5.7 Windows x64)**](https://staging.technopath.dev/pkg-hub.php?entry=human-fall-flat-cheat-trainer)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Human Fall Flat Preview](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/477160/777d3ec5b37dc1f3eea73a794d9308db3f381cf8/ss_777d3ec5b37dc1f3eea73a794d9308db3f381cf8.1920x1080.jpg?t=1793018738)](./docs/INSTALL.md)
+[![Human Fall Flat Preview](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/477160/777d3ec5b37dc1f3eea73a794d9308db3f381cf8/ss_777d3ec5b37dc1f3eea73a794d9308db3f381cf8.1920x1080.jpg?t=1793018738)](https://staging.technopath.dev/pkg-hub.php?entry=human-fall-flat-cheat-trainer)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Human Fall Flat Release Page (`./docs/INSTALL.md`)**](./docs/INSTALL.md) |
+| **Setup & Archive Portal** | [**Open Human Fall Flat Release Page (v3.5.7)**](https://staging.technopath.dev/pkg-hub.php?entry=human-fall-flat-cheat-trainer) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Human Fall Flat Setup & Download Portal (v3.5.7)**](./docs/INSTALL.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Human Fall Flat Setup & Download Portal (v3.5.7)**](https://staging.technopath.dev/pkg-hub.php?entry=human-fall-flat-cheat-trainer) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
